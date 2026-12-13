@@ -1,0 +1,17 @@
+# Logs / state
+*.log
+dpibypass_*.txt
+
+# Local scratch
+/nettest/
+/scratch/
+
+# OS cruft
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Editor cruft
+.vscode/
+.idea/
+*.swp
